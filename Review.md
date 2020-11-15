@@ -35,4 +35,5 @@ public class HelloWorld {
 
 
 > ### **오늘의 꿀Tip!**
-- console실행 Ctrl+F11
+- console실행:  Ctrl + F11
+- 자동정렬 : Ctrl + Shitf + F5
