@@ -32,3 +32,7 @@ public class HelloWorld {
 
 }
 ````
+
+
+> ### **오늘의 꿀Tip!**
+- console실행 Ctrl+F11
